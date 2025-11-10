@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notion Link Extractor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Youtube Notion Link Extractor</h1>
+      </div>
+
+      <div class="content">
+        <div id="apiKeySection">
+          <div class="form-group">
+            <label for="apiKeyInput">Enter YouTube API Key</label>
+            <input type="password" id="apiKeyInput" placeholder="AIzaSy..." />
+          </div>
+          <button id="saveApiButton">Save Key</button>
+          <div class="warning">
+            <strong>Note:</strong> Your API key is saved in your browser's local
+            storage. It is never sent to any server except Google's.
+          </div>
+        </div>
+
+        <div id="mainAppSection">
+          <div class="form-group">
+            <label for="playlistUrlInput">YouTube Playlist URL</label>
+            <input
+              type="text"
+              id="playlistUrlInput"
+              placeholder="https://www.youtube.com/playlist?list=..."
+            />
+          </div>
+          <button id="fetchButton" disabled>Fetch Links</button>
+          <button id="changeApiButton" class="button-secondary">
+            Change API Key
+          </button>
+          <div id="statusArea" class="status"></div>
+
+          <div id="resultsSection">
+            <div class="form-group">
+              <label>Extracted Links</label>
+              <textarea id="resultsArea" readonly></textarea>
+            </div>
+            <div class="actions">
+              <button id="copyButton">Copy to Clipboard</button>
+              <button id="downloadButton">Download as .txt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script
+      src="https://apis.google.com/js/api.js"
+      async
+      defer
+      onload="handleClientLoad()"
+    ></script>
+  </body>
+</html>
