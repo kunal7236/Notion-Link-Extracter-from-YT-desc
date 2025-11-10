@@ -111,3 +111,37 @@ button:disabled {
   margin-top: 15px;
   font-size: 0.9rem;
 }
+
+/* Help badge (top-right) */
+.help-badge {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  background: #24292e; /* GitHub dark */
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.help-badge svg {
+  display: block;
+  fill: #fff;
+}
+.help-badge span {
+  color: #fff;
+  white-space: nowrap;
+}
+.help-badge:hover {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 420px) {
+  .help-badge span { display: none; }
+  .help-badge { padding: 6px; border-radius: 6px; }
+}
