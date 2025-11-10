@@ -27,7 +27,7 @@ A small client-side tool that scans the video descriptions of a YouTube playlist
 The YouTube Data API requires an API key. Follow these steps in the Google Cloud Console:
 
 1. Create a Google Cloud project.
-   - Go to the Google Cloud Console.
+   - Go to the Google Cloud Console: [https://console.cloud.google.com/?authuser=1](https://console.cloud.google.com/?authuser=1)
    - Click the project drop-down menu and select **New Project**.
    - Give the project a name and click **Create**.
 
